@@ -6,7 +6,7 @@
 
 A voice-first, AI-powered platform that enables teachers to record spoken observations about student achievements, automatically extracts structured data using Gemini AI, and creates a verified talent discovery system for Indian schools.
 
-[Live Demo](https://vaani.pages.dev) · [AI Studio App](https://ai.studio/apps/e833bdce-e4fd-47ee-b109-f822d846d4fa)
+[Live Demo](https://vaani.veerakowshikkatam.workers.dev) · [AI Studio App](https://ai.studio/apps/e833bdce-e4fd-47ee-b109-f822d846d4fa)
 
 </div>
 
