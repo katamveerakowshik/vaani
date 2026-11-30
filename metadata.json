@@ -1,0 +1,6 @@
+{
+  "name": "Vaani",
+  "description": "Voice-first student development and talent discovery platform for Indian schools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

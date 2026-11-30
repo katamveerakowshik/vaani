@@ -1,0 +1,17 @@
+services:
+  vaani:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      # Optional: Set your Gemini API key for AI features.
+      # The app works without it (uses mock data).
+      # - GEMINI_API_KEY=your_key_here
+    volumes:
+      - vaani-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  vaani-data:
